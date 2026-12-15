@@ -3,7 +3,7 @@ import os
 import requests
 from bs4 import BeautifulSoup
 
-URL = "https://www.champion-toy.com.tw/"
+URL = "https://championtoys142000.bvshop.tw"
 NTFY_TOPIC = "my-champion-toy"
 KEYWORDS = ["特價", "出清", "優惠", "折扣", "活動", "限時", "福利品", "福袋"]
 STATE_FILE = "notified_items.json"
@@ -44,10 +44,14 @@ def check_site():
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     }
-    resp = requests.get(URL, headers=headers, timeout=20)
-    resp.raise_for_status()
-    resp.encoding = resp.apparent_encoding or "utf-8"
+    try:
+        resp = requests.get(URL, headers=headers, timeout=20)
+        resp.raise_for_status()
+    except Exception as e:
+        print(f"連線或抓取網站失敗 ({URL}): {e}")
+        return
 
+    resp.encoding = resp.apparent_encoding or "utf-8"
     soup = BeautifulSoup(resp.text, "html.parser")
     notified = load_notified()
     new_alerts = []
