@@ -1,6 +1,18 @@
-[
-  "【特價與活動商品】|https://championtoys142000.bvshop.tw/category/%E6%B4%BB%E5%8B%95%E7%89%B9%E5%83%B9%E5%95%86%E5%93%81",
-  "特價活動商品|https://championtoys142000.bvshop.tw/category/%E6%B4%BB%E5%8B%95%E7%89%B9%E5%83%B9%E5%95%86%E5%93%81",
-  "現貨|https://championtoys142000.bvshop.tw/category/%E7%8F%BE%E8%B2%A8%E5%95%86%E5%93%81",
-  "現貨商品|https://championtoys142000.bvshop.tw/category/%E7%8F%BE%E8%B2%A8%E5%95%86%E5%93%81"
-]
+{
+  "legacy": [
+    "【特價與活動商品】|https://championtoys142000.bvshop.tw/category/%E6%B4%BB%E5%8B%95%E7%89%B9%E5%83%B9%E5%95%86%E5%93%81",
+    "特價活動商品|https://championtoys142000.bvshop.tw/category/%E6%B4%BB%E5%8B%95%E7%89%B9%E5%83%B9%E5%95%86%E5%93%81",
+    "現貨|https://championtoys142000.bvshop.tw/category/%E7%8F%BE%E8%B2%A8%E5%95%86%E5%93%81",
+    "現貨商品|https://championtoys142000.bvshop.tw/category/%E7%8F%BE%E8%B2%A8%E5%95%86%E5%93%81"
+  ],
+  "items": {
+    "https://championtoys142000.bvshop.tw/category/%E7%8F%BE%E8%B2%A8%E5%95%86%E5%93%81": {
+      "fp": "6850b46d3df5",
+      "ts": 1797784520
+    },
+    "https://championtoys142000.bvshop.tw/category/%E6%B4%BB%E5%8B%95%E7%89%B9%E5%83%B9%E5%95%86%E5%93%81": {
+      "fp": "322a2f40d7e7",
+      "ts": 1797784520
+    }
+  }
+}
